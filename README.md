@@ -46,7 +46,8 @@ Founder & Director
 -------------
 About Andika Jafar Iconic Automobiles
 
-Andika Jafar Iconic Automobiles is a global classic and prestige car dealer based in Jakarta, Indonesia. Through its digital showroom at AndikaJafar.it.com, the brand offers curated vintage cars to clients around the world, combining authenticity, collector value, and concierge-level service.
+Andika Jafar Iconic Automobiles is a global classic and prestige car dealer based in Pontianak, Kalimantan Barat, Indonesia. 
+Through its digital showroom at AndikaJafar.it.com, the brand offers curated vintage cars to clients around the world, combining authenticity, collector value, and concierge-level service.
 
 
 
